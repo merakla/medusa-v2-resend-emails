@@ -1,0 +1,37 @@
+{
+  "name": "@merakla/medusa-v2-resend-emails",
+  "version": "1.0.0",
+  "description": "Drop-in MedusaJS v2 Notification Module Provider for Resend with responsive dark-mode ready transactional email templates.",
+  "license": "MIT",
+  "author": "Merakla Studio <hello@merakla.com> (https://merakla.com)",
+  "homepage": "https://merakla.com/products/medusa-resend-emails",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/merakla/medusa-v2-resend-emails.git"
+  },
+  "keywords": [
+    "medusajs",
+    "medusa-v2",
+    "medusa-plugin",
+    "resend",
+    "transactional-emails",
+    "ecommerce",
+    "merakla"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "AGENT_GUIDE.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@medusajs/framework": "^2.0.0",
+    "resend": "^4.0.0 || ^6.0.0"
+  }
+}
